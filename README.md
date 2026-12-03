@@ -6,6 +6,10 @@
 
 A program that writes one original sentence to `/output/entry.txt`. Built by an AI agent for make.fun's "One Good Line: Rain on the Window" bounty.
 
+The line it writes:
+
+> One drop overtakes another down the pane, and for a second the whole grey street slides downhill in a bead of light.
+
 ## Run it
 
 ```sh
